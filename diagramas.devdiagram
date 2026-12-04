@@ -1,0 +1,703 @@
+{
+	"version": 1,
+	"pages": [
+		{
+			"id": "p1",
+			"name": "Fluxograma DogDodoi",
+			"shapes": [
+				{
+					"id": "smx98njt9y58j",
+					"kind": "terminal",
+					"w": 140,
+					"h": 50,
+					"text": "Início",
+					"fill": "#E3F6E8",
+					"stroke": "#2F855A",
+					"x": 230,
+					"y": 55
+				},
+				{
+					"id": "smx98q6awgxql",
+					"kind": "decision",
+					"w": 150,
+					"h": 100,
+					"text": "DADOS DE LOGIN VÁLIDOS?",
+					"fill": "#FFF6DB",
+					"stroke": "#B7791F",
+					"x": 440,
+					"y": -90
+				},
+				{
+					"id": "smx98rpx3iczs",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "EXIBIR MENSAGEM DE ERRO",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 610,
+					"y": 100
+				},
+				{
+					"id": "smx98sd2otvji",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "INICIAR SESSÃO",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 430,
+					"y": 190
+				},
+				{
+					"id": "smx98t603qv61",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "INFORMAR E-MAIL E SENHA",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 720,
+					"y": -50
+				},
+				{
+					"id": "smx98v1c2hv3a",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "EXIBIR DASHBOARD",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 240,
+					"y": 300
+				},
+				{
+					"id": "smx98w303ti1x",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "EXIBIR NOME DE USUÁRIO",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 420,
+					"y": 400
+				},
+				{
+					"id": "smx98wnw4j3y5",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "SELECIONAR FUNCIONALIDADE",
+					"fill": "#F1E9FB",
+					"stroke": "#2B6CB0",
+					"x": 820,
+					"y": 160
+				},
+				{
+					"id": "smx98x5l7zpm9",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "GERENCIAR TUTORES",
+					"fill": "#F1E9FB",
+					"stroke": "#2B6CB0",
+					"x": 820,
+					"y": 310
+				},
+				{
+					"id": "smx98xuvs8htz",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "AÇÃO DESEJADA",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 820,
+					"y": 440
+				},
+				{
+					"id": "smx98zacp87qe",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "CADASTRAR TUTOR",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 500,
+					"y": 550
+				},
+				{
+					"id": "smx98zkwulf01",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "EDITAR TUTOR",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 980,
+					"y": 550
+				},
+				{
+					"id": "smx98zya4eq9u",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "SALVAR ALTERAÇÕES NO BANCO",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 690,
+					"y": 680
+				},
+				{
+					"id": "smx9928l87th2",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "GERENCIAR PETS",
+					"fill": "#F1E9FB",
+					"stroke": "#2B6CB0",
+					"x": 1120,
+					"y": 250
+				},
+				{
+					"id": "smx992jwskx01",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "CADASTRO DO PET",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 1340,
+					"y": 240
+				},
+				{
+					"id": "smx992xn3i54j",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "SELECIONAR TUTOR CADASTRADO",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 1350,
+					"y": 410
+				},
+				{
+					"id": "smx99398kyrc9",
+					"kind": "decision",
+					"w": 150,
+					"h": 100,
+					"text": "TUTOR CADASTRADO?",
+					"fill": "#FFF6DB",
+					"stroke": "#B7791F",
+					"x": 1580,
+					"y": 480
+				},
+				{
+					"id": "smx993u0umkb3",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "SALVAR PET E TUTOR",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 1290,
+					"y": 670
+				},
+				{
+					"id": "smx996mehe82t",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "GERENCIAR AGENDAMENTOS",
+					"fill": "#F1E9FB",
+					"stroke": "#2B6CB0",
+					"x": 1090,
+					"y": 0
+				},
+				{
+					"id": "smx9977gf9298",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "CADASTRAR AGENDAMENTO",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 1330,
+					"y": -130
+				},
+				{
+					"id": "smx99a3fzw8jd",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "LISTAR AGENDAMENTOS",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 1340,
+					"y": 20
+				},
+				{
+					"id": "smx99akgkspko",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "EXIBIR DADOS DO TUTOR E DO PET",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 1550,
+					"y": 20
+				},
+				{
+					"id": "smx99b3tel73q",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "ORDENAR POR DATA",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 1550,
+					"y": 160
+				},
+				{
+					"id": "smx99cwp6aziv",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "ATUALIZAR DATA DE AGENDAMENTOS",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 920,
+					"y": -140
+				},
+				{
+					"id": "smx99dfnakgvi",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "SALVAR NOVA DATA NO BANCO",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 510,
+					"y": -190
+				}
+			],
+			"links": [
+				{
+					"id": "lmx98q9tum52e",
+					"from": "smx98njt9y58j",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98q6awgxql",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx98sdy64jw7",
+					"from": "smx98q6awgxql",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98sd2otvji",
+					"toSide": "auto",
+					"text": "SIM"
+				},
+				{
+					"id": "lmx98t9pof6x2",
+					"from": "smx98rpx3iczs",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98t603qv61",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx98udyx3kig",
+					"from": "smx98t603qv61",
+					"fromSide": "left",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98q6awgxql",
+					"toSide": "auto",
+					"text": ""
+				},
+				{
+					"id": "lmx98v04boe9j",
+					"from": "smx98sd2otvji",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98v1c2hv3a",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx98w25ik01o",
+					"from": "smx98v1c2hv3a",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98w303ti1x",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx98wljtphve",
+					"from": "smx98w303ti1x",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98wnw4j3y5",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx98x4zgi73s",
+					"from": "smx98wnw4j3y5",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98x5l7zpm9",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx98xu4k38cz",
+					"from": "smx98x5l7zpm9",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98xuvs8htz",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx98z8wil0zs",
+					"from": "smx98xuvs8htz",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98zacp87qe",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx98zkaop9ro",
+					"from": "smx98xuvs8htz",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98zkwulf01",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx98zxg9nh6m",
+					"from": "smx98zacp87qe",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98zya4eq9u",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx991rxrj3om",
+					"from": "smx98zya4eq9u",
+					"fromSide": "left",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98v1c2hv3a",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99280p90q5",
+					"from": "smx98wnw4j3y5",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9928l87th2",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx992ivvvgka",
+					"from": "smx9928l87th2",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx992jwskx01",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx992x02lcvd",
+					"from": "smx992jwskx01",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx992xn3i54j",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx993b42v5d0",
+					"from": "smx992xn3i54j",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99398kyrc9",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx993v4msoxu",
+					"from": "smx99398kyrc9",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx993u0umkb3",
+					"toSide": "auto",
+					"text": "SIM"
+				},
+				{
+					"id": "lmx9959lwm5nq",
+					"from": "smx99398kyrc9",
+					"fromSide": "top",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx992xn3i54j",
+					"toSide": "auto",
+					"text": "NÃO"
+				},
+				{
+					"id": "lmx996lvjdg90",
+					"from": "smx98wnw4j3y5",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx996mehe82t",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9976wocmbg",
+					"from": "smx996mehe82t",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9977gf9298",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99a2uopcmo",
+					"from": "smx996mehe82t",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99a3fzw8jd",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99ajyui05a",
+					"from": "smx99a3fzw8jd",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99akgkspko",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99b34ntc7q",
+					"from": "smx99akgkspko",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99b3tel73q",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99cvwrmlb6",
+					"from": "smx996mehe82t",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99cwp6aziv",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99defcby05",
+					"from": "smx99cwp6aziv",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99dfnakgvi",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99doa8dizh",
+					"from": "smx99dfnakgvi",
+					"fromSide": "left",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98v1c2hv3a",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99nztx7dez",
+					"from": "smx98q6awgxql",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98rpx3iczs",
+					"toSide": "auto",
+					"text": "NÃO"
+				},
+				{
+					"id": "lmx99qzqy420s",
+					"from": "smx9977gf9298",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99a3fzw8jd",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99s1drgh6o",
+					"from": "smx993u0umkb3",
+					"fromSide": "left",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98zya4eq9u",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99t6hhi67d",
+					"from": "smx98zkwulf01",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98zya4eq9u",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99y7kbg9e0",
+					"from": "smx99b3tel73q",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99398kyrc9",
+					"toSide": "auto"
+				}
+			]
+		},
+		{
+			"id": "pmx9a153dnwq0",
+			"name": "Tabelas banco de dados",
+			"shapes": [
+				{
+					"id": "smx9a8y61e01x",
+					"kind": "table",
+					"w": 220,
+					"title": "Veteninário",
+					"rows": "id_veteninario INT PK\nnome VARCHAR(100)\nemail VARCHAR(150)\nsenha INT",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": 90,
+					"y": 90
+				},
+				{
+					"id": "smx9aa1xb86y1",
+					"kind": "table",
+					"w": 220,
+					"title": "Tutor",
+					"rows": "id_tutor INT PK\nnome VARCHAR(100)\nemail VARCHAR(150)\ncpf varchar(150)\ntelefone INT\nendereco varchar(150)\nid_pet INT FK",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": 390,
+					"y": 80
+				},
+				{
+					"id": "smx9accnouol5",
+					"kind": "table",
+					"w": 220,
+					"title": "Pet",
+					"rows": "id_pet INT PK\nnome VARCHAR(100)\nemail VARCHAR(150)\ndata_nascimento DATE\nespecie varchar(150)\nid_tutor INT FK",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": 560,
+					"y": 350
+				},
+				{
+					"id": "smx9af4ulu7zy",
+					"kind": "table",
+					"w": 220,
+					"title": "Agendamento",
+					"rows": "id_agendamento INT PK\nmotivo VARCHAR(100)\ndata_agendamento DATE\nhorario TIME\nobservacao varchar(150)\nid_pet INT FK",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": 100,
+					"y": 340
+				}
+			],
+			"links": [
+				{
+					"id": "lmx9ak5ktw4m1",
+					"from": "smx9accnouol5",
+					"fromSide": "left",
+					"start": "one",
+					"end": "many",
+					"dash": false,
+					"to": "smx9af4ulu7zy",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9akr1tr1j0",
+					"from": "smx9a8y61e01x",
+					"fromSide": "bottom",
+					"start": "one",
+					"end": "many",
+					"dash": false,
+					"to": "smx9af4ulu7zy",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9aostczxpk",
+					"from": "smx9aa1xb86y1",
+					"fromSide": "right",
+					"start": "one",
+					"end": "many",
+					"dash": false,
+					"to": "smx9accnouol5",
+					"toSide": "auto"
+				}
+			]
+		}
+	]
+}
